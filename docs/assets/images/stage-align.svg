@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" role="img">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe6fb"/><stop offset="1" stop-color="#eef2fb"/></linearGradient><clipPath id="c"><rect width="200" height="240" rx="16"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="200" height="240" fill="url(#bg)"/><rect x="24" y="44" width="152" height="152" rx="10" fill="#c9d5f5"/><g clip-path="url(#q)"><g transform="translate(100 116) scale(1.72)">
+  <path d="M-70 132C-70 82 -44 64 0 64S70 82 70 132V190H-70Z" fill="#0f766e"/><path d="M-16 64L0 82L16 64Z" fill="#115e59"/>
+  <g transform="rotate(0 0 40)"><rect x="-11" y="26" width="22" height="42" rx="8" fill="#e2aa86"/>
+  <ellipse cx="-30" cy="2" rx="6" ry="9" fill="#e2aa86"/><ellipse cx="30" cy="2" rx="6" ry="9" fill="#e2aa86"/>
+  <ellipse rx="30" ry="37" fill="#f2c6a6"/><path d="M-31 -4C-34 -40 -14 -47 0 -46C17 -47 35 -38 31 -4C27 -19 16 -27 0 -27C-14 -27 -26 -19 -31 -4Z" fill="#2f3452"/>
+  <path d="M-17 -13q6 -3.5 11 0M6 -13q6 -3.5 11 0" stroke="#2f3452" stroke-width="2.600" fill="none" stroke-linecap="round"/>
+  <circle cx="-11" cy="-3" r="3.100" fill="#1e1b4b"/><circle cx="11" cy="-3" r="3.100" fill="#1e1b4b"/><g fill="none" stroke="#1e1b4b" stroke-width="2.2"><circle cx="-11" cy="-3" r="8.5"/><circle cx="11" cy="-3" r="8.5"/><path d="M-2.5 -4q2.5 -2 5 0M-19.5 -4L-29 -6M19.5 -4L29 -6"/></g>
+  <path d="M0 2l-3 9h6" stroke="#e2aa86" stroke-width="2.400" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M-8 19q8 6 16 0" stroke="#9f4b45" stroke-width="2.600" fill="none" stroke-linecap="round"/></g></g></g><rect x="24" y="44" width="152" height="152" rx="10" fill="none" stroke="#4f46e5" stroke-width="3"/><circle cx="81.1" cy="110.8" r="4.2" fill="#14b8a6" stroke="#ffffff" stroke-width="1.600"/><circle cx="118.9" cy="110.8" r="4.2" fill="#14b8a6" stroke="#ffffff" stroke-width="1.600"/><circle cx="100.0" cy="134.9" r="4.2" fill="#14b8a6" stroke="#ffffff" stroke-width="1.600"/><circle cx="86.2" cy="148.7" r="4.2" fill="#14b8a6" stroke="#ffffff" stroke-width="1.600"/><circle cx="113.8" cy="148.7" r="4.2" fill="#14b8a6" stroke="#ffffff" stroke-width="1.600"/><clipPath id="q"><rect x="24" y="44" width="152" height="152" rx="10"/></clipPath><text x="100" y="222" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" font-weight="600" fill="#3730a3">112 × 112</text></g>
+</svg>

@@ -1,0 +1,96 @@
+site_name: Face Recognition
+site_description: Compare two faces and work with embeddings with REST API 1.0.
+copyright: Face Recognition · Self-hosted REST API 1.0
+site_dir: site
+docs_dir: docs
+strict: true
+
+theme:
+  name: material
+  variant: modern
+  language: en
+  logo: assets/images/logo.svg
+  favicon: assets/images/logo.svg
+  font: false                    # system fonts; the pages load nothing from a font service
+  # System appearance is the default, with explicit light/dark overrides.
+  # Users can cycle through System -> Light -> Dark -> System.
+  palette:
+    - media: "(prefers-color-scheme)"
+      primary: custom
+      accent: custom
+      toggle:
+        icon: lucide/sun-moon
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: lucide/sun
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: lucide/moon
+        name: Switch to system preference
+  features:
+    - navigation.tabs
+    - navigation.footer
+    - navigation.top
+    - toc.follow
+    - content.code.copy
+    - content.tabs.link
+    - search.highlight
+
+extra:
+  generator: false
+extra_css: [assets/style.css]
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.emoji:
+      emoji_index: zensical.extensions.emoji.twemoji
+      emoji_generator: zensical.extensions.emoji.to_svg
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - Home: index.md
+  - Getting Started:
+      - How it works: getting-started/overview.md
+      - First request: getting-started/quickstart.md
+  - API Reference:
+      - Overview: reference/rest-api.md
+      - Authentication: reference/auth.md
+      - Compare two images: reference/verify-face.md
+      - Compare an embedding with an image: reference/verify-embedding.md
+      - Compare two embeddings: reference/compare-embeddings.md
+      - Extract an embedding: reference/extract-embedding.md
+      - Detect faces: reference/detect-face.md
+      - Read the response: reference/responses.md
+      - Error codes: reference/errors.md
+      - Embedding format: reference/embeddings.md
+      - Health and service information: reference/health.md
+  - Usage Guide:
+      - Choose a route: guides/choose-a-route.md
+      - Scores and decisions: guides/decisions.md
+      - Photos that work: guides/photos.md
+      - Code examples: guides/examples.md
+  - Support:
+      - Privacy and records: support/privacy.md
+      - Troubleshooting: support/help.md
+      - Common questions: support/faq.md
