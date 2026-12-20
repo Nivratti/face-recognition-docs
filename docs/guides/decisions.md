@@ -13,7 +13,7 @@ Every comparison returns a score from 0 to 100 and a label. The label is the dec
 <div class="fr-outcomes">
 <div class="fr-outcome fr-outcome--ok"><div class="fr-outcome__title"><span class="fr-dot fr-dot--ok"></span>match</div><span class="fr-outcome__meta">HTTP 200 · success: true</span><p>The score reaches the threshold. Continue with your other checks.</p></div>
 <div class="fr-outcome fr-outcome--bad"><div class="fr-outcome__title"><span class="fr-dot fr-dot--bad"></span>no_match</div><span class="fr-outcome__meta">HTTP 200 · success: true</span><p>The score is below the threshold. Stop, or route the case for review.</p></div>
-<div class="fr-outcome fr-outcome--warn"><div class="fr-outcome__title"><span class="fr-dot fr-dot--warn"></span>No answer</div><span class="fr-outcome__meta">HTTP 4xx or 5xx · success: false</span><p>There is no decision. Follow the <a href="../../reference/errors/">error code</a>.</p></div>
+<div class="fr-outcome fr-outcome--warn"><div class="fr-outcome__title"><span class="fr-dot fr-dot--warn"></span>No answer</div><span class="fr-outcome__meta">HTTP 4xx or 5xx · success: false</span><p>There is no decision. Follow the <a href="../reference/errors.md">error code</a>.</p></div>
 </div>
 
 ## Read it correctly
